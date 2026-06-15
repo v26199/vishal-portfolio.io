@@ -16,9 +16,9 @@ export default function ContactPage() {
   return (
     <>
       <Header />
-      <main className="min-h-screen bg-background text-foreground">
+      <main className="min-h-screen bg-transparent text-foreground">
         {/* Hero Section */}
-        <section className="py-20 border-b bg-gradient-to-br from-ai-500/5 via-background to-cyber-500/5">
+        <section className="py-20 border-b bg-gradient-to-br from-ai-500/5 via-transparent to-cyber-500/5">
           <div className="container mx-auto px-4">
             <div className="mx-auto max-w-4xl text-center">
               <h1 className="text-4xl font-bold mb-6 md:text-5xl">Let's Build Something Great</h1>

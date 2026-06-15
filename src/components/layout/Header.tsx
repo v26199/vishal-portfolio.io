@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/layout/ThemeToggle";
-import { ThreeDLogoIcon } from "@/components/ui/ThreeDLogoIcon";
+import { LogoIcon } from "@/components/ui/LogoIcon";
 
 const navigation = [
   { name: "About", href: "/about" },
@@ -30,7 +30,7 @@ export function Header() {
             className="flex items-center gap-2.5 cursor-pointer select-none"
           >
             {/* Spinning 3D Neural Core Icon */}
-            <ThreeDLogoIcon />
+            <LogoIcon />
 
             <div className="flex flex-col sm:flex-row sm:items-baseline">
               <span className="text-base font-bold bg-clip-text text-foreground group-hover:text-primary transition-colors duration-300">

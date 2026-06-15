@@ -18,7 +18,7 @@ export default function MultimodalCaseStudy() {
   return (
     <>
       <Header />
-      <main className="min-h-screen bg-background text-foreground py-12">
+      <main className="min-h-screen bg-transparent text-foreground py-12">
         <div className="container mx-auto px-4 max-w-4xl">
           {/* Back button */}
           <Button variant="ghost" size="sm" asChild className="mb-8 hover:bg-muted">
