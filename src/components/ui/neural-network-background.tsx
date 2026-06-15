@@ -16,10 +16,13 @@ export function NeuralNetworkBackground() {
     let width = (canvas.width = window.innerWidth);
     let height = (canvas.height = window.innerHeight);
 
-    // Dynamic settings based on viewport size
-    const particleCount = Math.min(Math.floor((width * height) / 9000), 120);
-    const connectionDistance = 130;
-    const mouseConnectionDistance = 200;
+    // Dynamic settings based on viewport size and device type
+    const isMobile = width < 768;
+    const particleCount = isMobile 
+      ? 20 
+      : Math.min(Math.floor((width * height) / 9000), 120);
+    const connectionDistance = isMobile ? 80 : 130;
+    const mouseConnectionDistance = isMobile ? 100 : 200;
     const particles: Particle[] = [];
 
     const mouse = {
@@ -114,13 +117,15 @@ export function NeuralNetworkBackground() {
         p1.draw(ctx);
 
         // Connect nodes to each other
+        const connDistSq = connectionDistance * connectionDistance;
         for (let j = i + 1; j < particles.length; j++) {
           const p2 = particles[j];
           const dx = p1.x - p2.x;
           const dy = p1.y - p2.y;
-          const dist = Math.sqrt(dx * dx + dy * dy);
+          const distSq = dx * dx + dy * dy;
 
-          if (dist < connectionDistance) {
+          if (distSq < connDistSq) {
+            const dist = Math.sqrt(distSq);
             const alpha = (1 - dist / connectionDistance) * 0.18;
             ctx.beginPath();
             ctx.moveTo(p1.x, p1.y);
@@ -134,20 +139,24 @@ export function NeuralNetworkBackground() {
           }
         }
 
-        // Connect nodes to mouse
-        const dx = p1.x - mouse.x;
-        const dy = p1.y - mouse.y;
-        const dist = Math.sqrt(dx * dx + dy * dy);
+        // Connect nodes to mouse (only if mouse is in viewport)
+        if (mouse.x > -1000) {
+          const dx = p1.x - mouse.x;
+          const dy = p1.y - mouse.y;
+          const distSq = dx * dx + dy * dy;
+          const mouseRadiusSq = mouse.radius * mouse.radius;
 
-        if (dist < mouse.radius) {
-          const alpha = (1 - dist / mouse.radius) * 0.35;
-          ctx.beginPath();
-          ctx.moveTo(p1.x, p1.y);
-          ctx.lineTo(mouse.x, mouse.y);
-          // Highlight hover connection with bright active color
-          ctx.strokeStyle = `rgba(20, 184, 166, ${alpha})`;
-          ctx.lineWidth = 1.1;
-          ctx.stroke();
+          if (distSq < mouseRadiusSq) {
+            const dist = Math.sqrt(distSq);
+            const alpha = (1 - dist / mouse.radius) * 0.35;
+            ctx.beginPath();
+            ctx.moveTo(p1.x, p1.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            // Highlight hover connection with bright active color
+            ctx.strokeStyle = `rgba(20, 184, 166, ${alpha})`;
+            ctx.lineWidth = 1.1;
+            ctx.stroke();
+          }
         }
       }
 

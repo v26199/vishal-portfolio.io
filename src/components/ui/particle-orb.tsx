@@ -38,25 +38,6 @@ function OrbMesh() {
       // Slowly rotate orb in both axes
       pointsRef.current.rotation.y = time * 0.07;
       pointsRef.current.rotation.x = time * 0.035;
-      
-      // Wave deformation
-      const posAttr = pointsRef.current.geometry.attributes.position as THREE.BufferAttribute;
-      const positionsArray = posAttr.array as Float32Array;
-      
-      for (let i = 0; i < count; i++) {
-        const i3 = i * 3;
-        const x = positionsArray[i3];
-        const y = positionsArray[i3 + 1];
-        const z = positionsArray[i3 + 2];
-        
-        // Swell particles slightly using a sine wave based on distance and time
-        const dist = Math.sqrt(x*x + y*y + z*z);
-        const wave = Math.sin(dist * 3.0 - time * 1.5) * 0.003;
-        positionsArray[i3] = x * (1 + wave);
-        positionsArray[i3 + 1] = y * (1 + wave);
-        positionsArray[i3 + 2] = z * (1 + wave);
-      }
-      posAttr.needsUpdate = true;
     }
   });
 

@@ -89,10 +89,17 @@ export function ShaderGradientBackground() {
     const canvas = canvasRef.current;
     if (!canvas) return;
 
-    // Check if user prefers reduced motion
+    // Check if user is on mobile or prefers reduced motion
     const prefersReducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
+    const isMobile = window.innerWidth < 768;
+
+    if (isMobile) {
+      console.log("Mobile device detected, falling back to static CSS gradient for performance.");
+      setWebglSupported(false);
+      return;
+    }
 
     // Initialize WebGL context
     const gl =
