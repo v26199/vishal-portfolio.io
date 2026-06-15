@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<url><loc>https://vishalpatel.ai</loc><lastmod>2026-06-15T00:40:59.284Z</lastmod><changefreq>weekly</changefreq><priority>1</priority></url>
+<url><loc>https://vishalpatel.ai/about</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>https://vishalpatel.ai/blog</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://vishalpatel.ai/blog/langgraph-multi-agent-systems</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://vishalpatel.ai/case-studies</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://vishalpatel.ai/case-studies/crop-disease-detection</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://vishalpatel.ai/case-studies/immigration-rag-system</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://vishalpatel.ai/case-studies/multimodal-ai-pipeline</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://vishalpatel.ai/contact</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>https://vishalpatel.ai/projects</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>https://vishalpatel.ai/resume</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://vishalpatel.ai/services</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>https://vishalpatel.ai/services/ai-agent-development</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://vishalpatel.ai/services/document-ai-automation</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://vishalpatel.ai/services/rag-chatbot-development</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://vishalpatel.ai/sitemap.xml</loc><lastmod>2026-06-15T00:40:59.285Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+</urlset>
