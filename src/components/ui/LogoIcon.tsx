@@ -37,7 +37,7 @@ function SpinningCore() {
   );
 }
 
-export function ThreeDLogoIcon() {
+export function LogoIcon() {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {

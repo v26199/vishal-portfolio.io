@@ -331,9 +331,9 @@ export function ServicesPageClient() {
   return (
     <>
       <Header />
-      <main className="min-h-screen bg-background text-foreground pb-20 relative overflow-hidden">
+      <main className="min-h-screen bg-transparent text-foreground pb-20 relative overflow-hidden">
         {/* Decorative Background bubbles */}
-        <div className="absolute inset-0 -z-10 bg-gradient-to-br from-ai-500/10 via-background to-cyber-500/6 dark:from-ai-500/5 dark:to-cyber-500/3 pointer-events-none" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-br from-ai-500/10 via-transparent to-cyber-500/6 dark:from-ai-500/5 dark:to-cyber-500/3 pointer-events-none" />
         <div className="absolute top-[300px] left-[-100px] -z-10 h-96 w-96 rounded-full bg-ai-500/10 dark:bg-ai-500/3 blur-[130px] animate-pulse pointer-events-none" />
         <div className="absolute top-[800px] right-[-100px] -z-10 h-96 w-96 rounded-full bg-cyber-500/10 dark:bg-cyber-500/3 blur-[130px] animate-pulse pointer-events-none" />
 

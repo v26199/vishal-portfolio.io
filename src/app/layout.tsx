@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { NeuralNetworkBackground } from "@/components/ui/neural-network-background";
+import { ShaderGradientBackground } from "@/components/ui/shader-gradient-background";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -97,6 +98,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
+          <ShaderGradientBackground />
           <NeuralNetworkBackground />
           {children}
         </ThemeProvider>

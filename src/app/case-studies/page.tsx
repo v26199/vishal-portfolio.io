@@ -56,9 +56,9 @@ export default function CaseStudiesPage() {
   return (
     <>
       <Header />
-      <main className="min-h-screen bg-background text-foreground">
+      <main className="min-h-screen bg-transparent text-foreground">
         {/* Case Studies Hero */}
-        <section className="relative overflow-hidden py-20 bg-gradient-to-br from-ai-500/5 via-background to-cyber-500/5 border-b">
+        <section className="relative overflow-hidden py-20 bg-gradient-to-br from-ai-500/5 via-transparent to-cyber-500/5 border-b">
           <div className="container mx-auto px-4">
             <div className="mx-auto max-w-4xl text-center">
               <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl mb-6">

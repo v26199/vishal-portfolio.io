@@ -26,9 +26,9 @@ export default function MachineLearningEngineeringPage() {
   return (
     <>
       <Header />
-      <main className="min-h-screen bg-background text-foreground">
+      <main className="min-h-screen bg-transparent text-foreground">
         {/* Service Hero */}
-        <section className="relative overflow-hidden py-20 bg-gradient-to-br from-primary/5 via-background to-cyber-500/5 border-b">
+        <section className="relative overflow-hidden py-20 bg-gradient-to-br from-primary/5 via-transparent to-cyber-500/5 border-b">
           <div className="container mx-auto px-4 max-w-5xl">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-7 text-left space-y-6">
